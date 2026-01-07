@@ -1,0 +1,144 @@
+/* -------- RESET -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* -------- BODY -------- */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+/* -------- CONTAINER -------- */
+.container {
+  width: 360px;
+  background: rgba(15, 23, 42, 0.9);
+  padding: 32px;
+  border-radius: 14px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* -------- TITLE -------- */
+h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* -------- INPUT GROUP -------- */
+.input-group {
+  margin-bottom: 18px;
+  position: relative;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  color: #e5e7eb;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+input::placeholder {
+  color: #64748b;
+}
+
+input:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+}
+
+/* -------- PASSWORD TOGGLE -------- */
+.password-box span {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.password-box span:hover {
+  opacity: 1;
+}
+
+/* -------- ERROR TEXT -------- */
+.error {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #fb7185;
+}
+
+/* -------- PASSWORD STRENGTH -------- */
+.strength {
+  margin-bottom: 16px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* -------- BUTTON -------- */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  border: none;
+  border-radius: 8px;
+  color: #020617;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.35);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* -------- SWITCH TEXT -------- */
+.switch {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.switch span {
+  color: #38bdf8;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.switch span:hover {
+  text-decoration: underline;
+}
+
+/* -------- RESPONSIVE -------- */
+@media (max-width: 420px) {
+  .container {
+    width: 92%;
+    padding: 26px;
+  }
+}

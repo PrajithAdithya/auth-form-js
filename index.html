@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & Signup</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container">
+        <h2 id="formTitle">Signup</h2>
+
+        <form id="authForm">
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" />
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email" />
+                <small class="error"></small>
+            </div>
+
+            <div class="input-group password-box">
+                <input type="password" id="password" placeholder="Password" />
+                <span id="togglePassword">👁</span>
+                <small class="error"></small>
+            </div>
+
+            <div class="strength">
+                <span id="strengthText"></span>
+            </div>
+
+            <button type="submit">Submit</button>
+
+            <p class="switch">
+                Already have an account?
+                <span id="toggleForm">Login</span>
+            </p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
